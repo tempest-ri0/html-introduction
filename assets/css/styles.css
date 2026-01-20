@@ -1,0 +1,19 @@
+ul{
+    list-style-type: none;
+    margin: 0%;
+    padding: 0%;
+    background-color: green;
+    overflow: hidden; 
+}
+li{
+    float: left;
+}
+li a{
+    display: block;
+    padding: 10px;
+    text-decoration: none;
+    color: aliceblue;
+}
+li a:hover{
+    background-color: chocolate;
+}
